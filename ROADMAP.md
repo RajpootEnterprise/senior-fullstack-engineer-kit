@@ -1,6 +1,6 @@
-# Senior Full-Stack & Backend Engineer Knowledge Base â€” Roadmap
+# Senior Full-Stack & Backend Engineer Knowledge Base Ã¢â‚¬â€ Roadmap
 
-This roadmap tracks every chapter to be written in **book-quality, self-contained depth** (2,000â€“6,000+ words per major chapter, following the 16-section mandatory template).
+This roadmap tracks every chapter to be written in **book-quality, self-contained depth** (2,000Ã¢â‚¬â€œ6,000+ words per major chapter, following the 16-section mandatory template).
 
 ---
 
@@ -8,40 +8,40 @@ This roadmap tracks every chapter to be written in **book-quality, self-containe
 
 ```text
 senior-fullstack-engineer-kit/
-â”œâ”€â”€ README.md
-â”œâ”€â”€ ROADMAP.md
-â”œâ”€â”€ PROGRESS.md
-â”œâ”€â”€ 01-system-design/
-â”‚   â”œâ”€â”€ 01-fundamentals/
-â”‚   â”œâ”€â”€ 02-building-blocks/
-â”‚   â”œâ”€â”€ 03-distributed-systems/
-â”‚   â”œâ”€â”€ 04-architecture-styles/
-â”‚   â”œâ”€â”€ 05-case-studies/
-â”‚   â””â”€â”€ 06-lld-and-cross-cutting/
-â”œâ”€â”€ 02-java/
-â”œâ”€â”€ 03-spring-ecosystem/
-â”œâ”€â”€ 04-databases/
-â”œâ”€â”€ 05-data-structures-and-algorithms/
-â”œâ”€â”€ 06-computer-fundamentals/
-â”œâ”€â”€ 07-api-design-and-security/
-â”œâ”€â”€ 08-devops-and-cloud/
-â”œâ”€â”€ 09-testing-and-code-quality/
-â”œâ”€â”€ 10-modern-additions/
-â””â”€â”€ 11-career-layer/
+Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ README.md
+Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ ROADMAP.md
+Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ PROGRESS.md
+Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ 01-system-design/
+Ã¢â€â€š   Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ 01-fundamentals/
+Ã¢â€â€š   Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ 02-building-blocks/
+Ã¢â€â€š   Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ 03-distributed-systems/
+Ã¢â€â€š   Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ 04-architecture-styles/
+Ã¢â€â€š   Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ 05-case-studies/
+Ã¢â€â€š   Ã¢â€â€Ã¢â€â‚¬Ã¢â€â‚¬ 06-lld-and-cross-cutting/
+Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ 02-java/
+Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ 03-spring-ecosystem/
+Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ 04-databases/
+Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ 05-data-structures-and-algorithms/
+Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ 06-computer-fundamentals/
+Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ 07-api-design-and-security/
+Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ 08-devops-and-cloud/
+Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ 09-testing-and-code-quality/
+Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ 10-modern-additions/
+Ã¢â€â€Ã¢â€â‚¬Ã¢â€â‚¬ 11-career-layer/
 ```
 
 ---
 
 ## 0. Root & Tracking
-- [ ] `README.md` â€” Full navigable index and suggested study order
-- [x] `PROGRESS.md` â€” Batch-by-batch progress tracker
+- [ ] `README.md` Ã¢â‚¬â€ Full navigable index and suggested study order
+- [x] `PROGRESS.md` Ã¢â‚¬â€ Batch-by-batch progress tracker
 
 ## 1. System Design
 ### 1.1 Fundamentals
 - [x] `01-system-design/01-fundamentals/01-scalability-availability-reliability.md`
 - [x] `01-system-design/01-fundamentals/02-latency-throughput-back-of-envelope.md`
-- [ ] `01-system-design/01-fundamentals/03-cap-pacelc-consistency-models.md`
-- [ ] `01-system-design/01-fundamentals/04-sla-slo-sli-error-budgets.md`
+- [x] `01-system-design/01-fundamentals/03-cap-pacelc-consistency-models.md`
+- [x] `01-system-design/01-fundamentals/04-sla-slo-sli-error-budgets.md`
 
 ### 1.2 Building Blocks
 - [ ] `01-system-design/02-building-blocks/01-load-balancers-reverse-proxy-dns.md`

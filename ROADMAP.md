@@ -1,6 +1,6 @@
-# Senior Full-Stack & Backend Engineer Knowledge Base — Roadmap
+# Senior Full-Stack & Backend Engineer Knowledge Base â€” Roadmap
 
-This roadmap tracks every chapter to be written in **book-quality, self-contained depth** (2,000–6,000+ words per major chapter, following the 16-section mandatory template).
+This roadmap tracks every chapter to be written in **book-quality, self-contained depth** (2,000â€“6,000+ words per major chapter, following the 16-section mandatory template).
 
 ---
 
@@ -8,38 +8,38 @@ This roadmap tracks every chapter to be written in **book-quality, self-containe
 
 ```text
 senior-fullstack-engineer-kit/
-├── README.md
-├── ROADMAP.md
-├── PROGRESS.md
-├── 01-system-design/
-│   ├── 01-fundamentals/
-│   ├── 02-building-blocks/
-│   ├── 03-distributed-systems/
-│   ├── 04-architecture-styles/
-│   ├── 05-case-studies/
-│   └── 06-lld-and-cross-cutting/
-├── 02-java/
-├── 03-spring-ecosystem/
-├── 04-databases/
-├── 05-data-structures-and-algorithms/
-├── 06-computer-fundamentals/
-├── 07-api-design-and-security/
-├── 08-devops-and-cloud/
-├── 09-testing-and-code-quality/
-├── 10-modern-additions/
-└── 11-career-layer/
+â”œâ”€â”€ README.md
+â”œâ”€â”€ ROADMAP.md
+â”œâ”€â”€ PROGRESS.md
+â”œâ”€â”€ 01-system-design/
+â”‚   â”œâ”€â”€ 01-fundamentals/
+â”‚   â”œâ”€â”€ 02-building-blocks/
+â”‚   â”œâ”€â”€ 03-distributed-systems/
+â”‚   â”œâ”€â”€ 04-architecture-styles/
+â”‚   â”œâ”€â”€ 05-case-studies/
+â”‚   â””â”€â”€ 06-lld-and-cross-cutting/
+â”œâ”€â”€ 02-java/
+â”œâ”€â”€ 03-spring-ecosystem/
+â”œâ”€â”€ 04-databases/
+â”œâ”€â”€ 05-data-structures-and-algorithms/
+â”œâ”€â”€ 06-computer-fundamentals/
+â”œâ”€â”€ 07-api-design-and-security/
+â”œâ”€â”€ 08-devops-and-cloud/
+â”œâ”€â”€ 09-testing-and-code-quality/
+â”œâ”€â”€ 10-modern-additions/
+â””â”€â”€ 11-career-layer/
 ```
 
 ---
 
 ## 0. Root & Tracking
-- [ ] `README.md` — Full navigable index and suggested study order
-- [ ] `PROGRESS.md` — Batch-by-batch progress tracker
+- [ ] `README.md` â€” Full navigable index and suggested study order
+- [x] `PROGRESS.md` â€” Batch-by-batch progress tracker
 
 ## 1. System Design
 ### 1.1 Fundamentals
-- [ ] `01-system-design/01-fundamentals/01-scalability-availability-reliability.md`
-- [ ] `01-system-design/01-fundamentals/02-latency-throughput-back-of-envelope.md`
+- [x] `01-system-design/01-fundamentals/01-scalability-availability-reliability.md`
+- [x] `01-system-design/01-fundamentals/02-latency-throughput-back-of-envelope.md`
 - [ ] `01-system-design/01-fundamentals/03-cap-pacelc-consistency-models.md`
 - [ ] `01-system-design/01-fundamentals/04-sla-slo-sli-error-budgets.md`
 

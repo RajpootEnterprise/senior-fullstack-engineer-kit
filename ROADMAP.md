@@ -1,6 +1,6 @@
-# Senior Full-Stack & Backend Engineer Knowledge Base Ã¢â‚¬â€ Roadmap
+# Senior Full-Stack & Backend Engineer Knowledge Base ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â Roadmap
 
-This roadmap tracks every chapter to be written in **book-quality, self-contained depth** (2,000Ã¢â‚¬â€œ6,000+ words per major chapter, following the 16-section mandatory template).
+This roadmap tracks every chapter to be written in **book-quality, self-contained depth** (2,000ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“6,000+ words per major chapter, following the 16-section mandatory template).
 
 ---
 
@@ -8,33 +8,33 @@ This roadmap tracks every chapter to be written in **book-quality, self-containe
 
 ```text
 senior-fullstack-engineer-kit/
-Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ README.md
-Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ ROADMAP.md
-Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ PROGRESS.md
-Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ 01-system-design/
-Ã¢â€â€š   Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ 01-fundamentals/
-Ã¢â€â€š   Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ 02-building-blocks/
-Ã¢â€â€š   Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ 03-distributed-systems/
-Ã¢â€â€š   Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ 04-architecture-styles/
-Ã¢â€â€š   Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ 05-case-studies/
-Ã¢â€â€š   Ã¢â€â€Ã¢â€â‚¬Ã¢â€â‚¬ 06-lld-and-cross-cutting/
-Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ 02-java/
-Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ 03-spring-ecosystem/
-Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ 04-databases/
-Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ 05-data-structures-and-algorithms/
-Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ 06-computer-fundamentals/
-Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ 07-api-design-and-security/
-Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ 08-devops-and-cloud/
-Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ 09-testing-and-code-quality/
-Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ 10-modern-additions/
-Ã¢â€â€Ã¢â€â‚¬Ã¢â€â‚¬ 11-career-layer/
+ÃƒÂ¢Ã¢â‚¬ÂÃ…â€œÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ README.md
+ÃƒÂ¢Ã¢â‚¬ÂÃ…â€œÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ ROADMAP.md
+ÃƒÂ¢Ã¢â‚¬ÂÃ…â€œÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ PROGRESS.md
+ÃƒÂ¢Ã¢â‚¬ÂÃ…â€œÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ 01-system-design/
+ÃƒÂ¢Ã¢â‚¬ÂÃ¢â‚¬Å¡   ÃƒÂ¢Ã¢â‚¬ÂÃ…â€œÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ 01-fundamentals/
+ÃƒÂ¢Ã¢â‚¬ÂÃ¢â‚¬Å¡   ÃƒÂ¢Ã¢â‚¬ÂÃ…â€œÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ 02-building-blocks/
+ÃƒÂ¢Ã¢â‚¬ÂÃ¢â‚¬Å¡   ÃƒÂ¢Ã¢â‚¬ÂÃ…â€œÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ 03-distributed-systems/
+ÃƒÂ¢Ã¢â‚¬ÂÃ¢â‚¬Å¡   ÃƒÂ¢Ã¢â‚¬ÂÃ…â€œÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ 04-architecture-styles/
+ÃƒÂ¢Ã¢â‚¬ÂÃ¢â‚¬Å¡   ÃƒÂ¢Ã¢â‚¬ÂÃ…â€œÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ 05-case-studies/
+ÃƒÂ¢Ã¢â‚¬ÂÃ¢â‚¬Å¡   ÃƒÂ¢Ã¢â‚¬ÂÃ¢â‚¬ÂÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ 06-lld-and-cross-cutting/
+ÃƒÂ¢Ã¢â‚¬ÂÃ…â€œÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ 02-java/
+ÃƒÂ¢Ã¢â‚¬ÂÃ…â€œÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ 03-spring-ecosystem/
+ÃƒÂ¢Ã¢â‚¬ÂÃ…â€œÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ 04-databases/
+ÃƒÂ¢Ã¢â‚¬ÂÃ…â€œÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ 05-data-structures-and-algorithms/
+ÃƒÂ¢Ã¢â‚¬ÂÃ…â€œÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ 06-computer-fundamentals/
+ÃƒÂ¢Ã¢â‚¬ÂÃ…â€œÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ 07-api-design-and-security/
+ÃƒÂ¢Ã¢â‚¬ÂÃ…â€œÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ 08-devops-and-cloud/
+ÃƒÂ¢Ã¢â‚¬ÂÃ…â€œÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ 09-testing-and-code-quality/
+ÃƒÂ¢Ã¢â‚¬ÂÃ…â€œÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ 10-modern-additions/
+ÃƒÂ¢Ã¢â‚¬ÂÃ¢â‚¬ÂÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ 11-career-layer/
 ```
 
 ---
 
 ## 0. Root & Tracking
-- [ ] `README.md` Ã¢â‚¬â€ Full navigable index and suggested study order
-- [x] `PROGRESS.md` Ã¢â‚¬â€ Batch-by-batch progress tracker
+- [ ] `README.md` ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â Full navigable index and suggested study order
+- [x] `PROGRESS.md` ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â Batch-by-batch progress tracker
 
 ## 1. System Design
 ### 1.1 Fundamentals
@@ -44,8 +44,8 @@ senior-fullstack-engineer-kit/
 - [x] `01-system-design/01-fundamentals/04-sla-slo-sli-error-budgets.md`
 
 ### 1.2 Building Blocks
-- [ ] `01-system-design/02-building-blocks/01-load-balancers-reverse-proxy-dns.md`
-- [ ] `01-system-design/02-building-blocks/02-cdn-and-api-gateway.md`
+- [x] `01-system-design/02-building-blocks/01-load-balancers-reverse-proxy-dns.md`
+- [x] `01-system-design/02-building-blocks/02-cdn-and-api-gateway.md`
 - [ ] `01-system-design/02-building-blocks/03-caching-strategies-and-redis-internals.md`
 - [ ] `01-system-design/02-building-blocks/04-databases-sharding-replication-consistent-hashing.md`
 - [ ] `01-system-design/02-building-blocks/05-message-queues-and-streaming-kafka-rabbitmq.md`
